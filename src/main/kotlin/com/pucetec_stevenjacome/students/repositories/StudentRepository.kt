@@ -6,4 +6,7 @@ import org.springframework.stereotype.Repository
 
 
 @Repository
-interface StudentRepository: JpaRepository<Student, Long>
+interface StudentRepository: JpaRepository<Student, Long>{
+    //selec distinc
+    fun existsByEmail(email: String): Boolean
+}

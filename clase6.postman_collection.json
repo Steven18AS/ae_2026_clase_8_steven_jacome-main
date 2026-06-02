@@ -1,0 +1,48 @@
+{
+  "info": {
+    "_postman_id": "28244764-819e-47d2-bcde-6d90b4fab97e",
+    "name": "clase 6",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "54778174",
+    "_collection_link": "https://go.postman.co/collection/54778174-28244764-819e-47d2-bcde-6d90b4fab97e?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "crear estudiante",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"name\": \"Kimberly Zurita\",\r\n  \"email\": \"kimberly.zurita@ejemplo.com\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8787/api/students",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8787",
+          "path": [
+            "api",
+            "students"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "listar estudiantes",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}
