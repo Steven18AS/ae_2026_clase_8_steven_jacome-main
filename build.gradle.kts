@@ -6,7 +6,7 @@ plugins {
 	kotlin("plugin.jpa") version "2.2.21"
 }
 
-group = "com.pucetec-isacalero"
+group = "com.pucetec_stevenjacome"
 version = "0.0.1-SNAPSHOT"
 
 java {
