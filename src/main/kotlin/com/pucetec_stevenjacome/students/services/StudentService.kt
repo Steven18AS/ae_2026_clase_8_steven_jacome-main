@@ -48,4 +48,11 @@ class StudentService(
             )
         }
     }
+
+    fun getStudentById(id: Long): StudentResponse {
+        logger.info("Getting student with id: $id")
+        val student = studentRepository.findById(id)
+            .orElseThrow { RuntimeException("Student with id $id not found") }
+        return student.toResponse()
+    }
 }

@@ -5,6 +5,7 @@ import com.pucetec_stevenjacome.students.dto.StudentResponse
 import com.pucetec_stevenjacome.students.services.StudentService
 import org.slf4j.LoggerFactory
 import org.springframework.web.bind.annotation.GetMapping
+import org.springframework.web.bind.annotation.PathVariable
 import org.springframework.web.bind.annotation.PostMapping
 import org.springframework.web.bind.annotation.RequestBody
 import org.springframework.web.bind.annotation.RestController
@@ -28,5 +29,14 @@ class StudentController (
     open fun getAllStudents(): List<StudentResponse>{
         logger.info("Getting all students")
         return studentService.getAllStudents()
+    }
+
+    @GetMapping("/api/students/{id}")
+    fun getStudentById(
+        @PathVariable
+        id: Long
+    ): StudentResponse{
+        logger.info("Getting student with id: $id")
+        return studentService.getStudentById(id)
     }
 }
